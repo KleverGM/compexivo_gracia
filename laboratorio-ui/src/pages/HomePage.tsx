@@ -1,0 +1,21 @@
+import { Container, Paper, Typography, Stack } from "@mui/material";
+
+export default function HomePage() {
+  return (
+    <Container sx={{ mt: 3 }}>
+      <Paper sx={{ p: 3 }}>
+        <Stack direction="row" spacing={1} alignItems="center" sx={{ mb: 1 }}>
+          <Typography variant="h5">Examen Frontend — Laboratorio UI</Typography>
+        </Stack>
+
+        <Typography variant="body1" sx={{ mb: 2 }}>
+          SPA React + TypeScript + MUI + Router. Consume la API del examen (DRF paginado).
+        </Typography>
+
+        <Typography variant="body2" color="text.secondary">
+          Flujo: Órdenes (público) → Login → Admin (Panel) → CRUD Lab Tests / Lab Orders.
+        </Typography>
+      </Paper>
+    </Container>
+  );
+}
